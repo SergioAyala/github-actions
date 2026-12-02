@@ -21,7 +21,7 @@ app.get('/adios', (req, res) => {
 
 app.get('/error', (req, res) => {
     res.status(500).send('Error interno del servidor')
-}
+});
 
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);

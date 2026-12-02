@@ -3,9 +3,9 @@ name: Verificar Node y Docker
 # Cuándo se ejecuta: al hacer push o pull request en la rama main
 on:
   push:
-    branches: [ main ]
+    branches: [ desarrollo ]
   pull_request:
-    branches: [ main ]
+    branches: [ desarrollo ]
 
 jobs:
   build-and-test:

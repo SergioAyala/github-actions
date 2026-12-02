@@ -11,6 +11,10 @@ app.get('/hola', (req, res) => {
   res.send('Hola, mundo!');
 });
 
+app.post('/hola', (req, res) => {
+  res.send('Hola, mundo post!');
+});
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });

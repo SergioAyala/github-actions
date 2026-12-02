@@ -1,0 +1,32 @@
+name: Verificar Node y Docker
+
+# Cuándo se ejecuta: al hacer push o pull request en la rama main
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Descarga tu código en el servidor de GitHub
+      - name: Obtener código del repositorio
+        uses: actions/checkout@v4
+
+      # 2. Configura Node.js y prueba la sintaxis del archivo
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependencias y verificar sintaxis
+        run: |
+          npm install
+          node --check index.js
+
+      # 3. Comprueba que la imagen de Docker compila correctamente
+      - name: Probar construcción de Docker
+        run: docker build -t hola-mundo-node .

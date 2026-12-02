@@ -20,7 +20,7 @@ app.get('/adios', (req, res) => {
 });
 
 app.get('/error', (req, res) => {
-    res.status(6000).send('Adiós, mundo!');
+    res.status(500).send('Error interno del servidor')
 });
 
 app.listen(PORT, '0.0.0.0', () => {

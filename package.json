@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/SergioAyala/github-actions#readme",
   "dependencies": {
+    "audit": "^0.0.6",
     "express": "^5.3.0"
   }
 }

@@ -19,6 +19,10 @@ app.get('/adios', (req, res) => {
     res.status(200).send('Adiós, mundo!');
 });
 
+app.get('/error', (req, res) => {
+    res.status(6000).send('Adiós, mundo!');
+});
+
 app.listen(PORT, '0.0.0.0', () => {
   console.log(`Servidor escuchando en el puerto ${PORT}`);
 });

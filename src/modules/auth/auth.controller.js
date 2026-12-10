@@ -1,4 +1,4 @@
-const authService = require('./auth.service');
+const authService = require('../auth/auth.service');
 
 async function loginHandler(req, res, next) {
   try {
